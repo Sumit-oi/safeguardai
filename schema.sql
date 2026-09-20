@@ -1,0 +1,2 @@
+-- SQLite schema is created automatically by db.py.
+-- No PostgreSQL server is required for the local version.
