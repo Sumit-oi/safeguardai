@@ -18,10 +18,12 @@ import ppe_detection
 app = Flask(__name__)
 app.config.from_object(Config)
 
-UPLOAD_FOLDER = os.path.join(os.path.dirname(__file__), "static", "uploads")
+UPLOAD_FOLDER = os.path.join(os.path.dirname(__file__), "data", "uploads")
 os.makedirs(UPLOAD_FOLDER, exist_ok=True)
 
-# Create the local SQLite database and demo data if needed.\ndb.init_db()\n
+# Create the local SQLite database and demo data if needed.
+db.init_db()
+
 
 def login_required(view_func):
     """Decorator that redirects to /login if no user is in session."""

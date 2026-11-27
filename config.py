@@ -9,3 +9,5 @@ class Config:
         "SECRET_KEY",
         "safeguard-ai-demo-secret-key-change-in-production"
     )
+    # Override this on hosted deployments before the database is first created.
+    ADMIN_PASSWORD = os.environ.get("SAFEGUARDAI_ADMIN_PASSWORD", "admin123")

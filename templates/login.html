@@ -1,0 +1,4 @@
+{% extends 'base.html' %}{% block title %}Sign in · SafeGuard AI{% endblock %}{% block content %}
+<section class="auth card"><p class="eyebrow">WORKPLACE SAFETY MONITORING</p><h1>Welcome back</h1><p class="muted">Sign in to view the safety dashboard.</p>
+<form method="post"><label>Username<input name="username" autocomplete="username" required></label><label>Password<input type="password" name="password" autocomplete="current-password" required></label><button>Sign in</button></form>
+<p class="muted small">Demo: <b>admin</b> / <b>admin123</b> · <a href="{{ url_for('register') }}">Create worker account</a></p></section>{% endblock %}

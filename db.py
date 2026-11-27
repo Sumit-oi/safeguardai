@@ -122,7 +122,7 @@ def init_db():
             conn.execute(
                 "INSERT INTO users (username,email,password_hash,role) VALUES (?,?,?,?)",
                 ("admin", "admin@safeguard.local",
-                 generate_password_hash("admin123"), "admin"),
+                 generate_password_hash(Config.ADMIN_PASSWORD), "admin"),
             )
         conn.commit()
     finally:
